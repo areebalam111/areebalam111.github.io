@@ -33,7 +33,7 @@ function route(){
  document.querySelectorAll('nav a').forEach(a=>a.hash===hash?a.setAttribute('aria-current','page'):a.removeAttribute('aria-current'));
  document.title=hash==='#home'?'Areeb Alam | Investment Research & Credit Risk':document.querySelector('nav [aria-current]').textContent+' | Areeb Alam';
  document.body.classList.toggle("inner",hash!=="#home");
- const target=["#experience","#credentials"].includes(location.hash) && document.querySelector(location.hash);
+ const target=["#experience","#credentials","#degrees"].includes(location.hash) && document.querySelector(location.hash);
  if(target)target.scrollIntoView();else window.scrollTo(0,0);
 }
 window.addEventListener('hashchange',route);

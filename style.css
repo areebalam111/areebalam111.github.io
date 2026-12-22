@@ -138,3 +138,8 @@ details{margin:0}
 .cert p{margin:14px 0 0;line-height:1.65;font-size:16px;color:#485b6a}
 @media(max-width:920px){.certs{grid-template-columns:1fr;gap:42px}.gallery{padding:54px 0}.cert{max-width:640px}}
 @media(max-width:650px){.meta{font-size:4.5vw;gap:1.45vw;letter-spacing:.02em}.meta em{font-size:3vw}}
+
+#degrees .certs{grid-template-columns:repeat(2,minmax(0,1fr))}
+#degrees img{height:clamp(300px,31vw,440px);aspect-ratio:auto;object-fit:contain;padding:12px}
+#degrees sub{margin-top:4px}
+@media(max-width:760px){#degrees .certs{grid-template-columns:1fr}#degrees img{height:auto;max-height:440px}}
