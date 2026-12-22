@@ -21,6 +21,49 @@ function render(id,items){
    el.textContent=item[field];row.append(el);
   }
   if(item.url)row.insertAdjacentHTML('beforeend','<i data-icon="up"></i>');
+  if (item.outcome) {
+   const result = document.createElement('p');
+   result.textContent = item.outcome.summary + ' ';
+   const source = document.createElement('a');
+   source.href = item.outcome.source;
+   source.textContent = 'Official closing rates ↗';
+   source.target = '_blank';
+   source.rel = 'noopener';
+   result.append(source);
+   row.append(result);
+  }
+  if (item.files?.length) {
+   const files = document.createElement('div');
+   files.className = 'project-files';
+   for (const file of item.files) {
+    const link = document.createElement('a');
+    link.href = file.url;
+    link.textContent = file.label + ' ↗';
+    link.target = '_blank';
+    link.rel = 'noopener';
+    files.append(link);
+   }
+   row.append(files);
+  }
+  if (item.previews?.length) {
+   const gallery = document.createElement('div');
+   gallery.className = 'project-gallery';
+   for (const preview of item.previews) {
+    const link = document.createElement('a');
+    link.href = preview.url;
+    link.target = '_blank';
+    link.rel = 'noopener';
+    const image = document.createElement('img');
+    image.src = preview.url;
+    image.alt = preview.label;
+    image.loading = 'lazy';
+    const caption = document.createElement('span');
+    caption.textContent = preview.label + ' ↗';
+    link.append(image, caption);
+    gallery.append(link);
+   }
+   row.append(gallery);
+  }
   list.append(row);
  }
 }

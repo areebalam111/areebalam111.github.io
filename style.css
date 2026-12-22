@@ -143,3 +143,12 @@ details{margin:0}
 #degrees img{height:clamp(300px,31vw,440px);aspect-ratio:auto;object-fit:contain;padding:12px}
 #degrees sub{margin-top:4px}
 @media(max-width:760px){#degrees .certs{grid-template-columns:1fr}#degrees img{height:auto;max-height:440px}}
+
+.row p a{color:var(--green);text-decoration:underline;text-underline-offset:3px}
+.project-files{display:flex;gap:10px;flex-wrap:wrap;margin:24px 0;color:var(--green)}
+.project-files a{padding:8px 12px;border:1px solid var(--line);border-radius:6px;font-size:14px;letter-spacing:0;background:white}
+.project-files a:hover,.project-gallery a:hover{border-color:var(--green)}
+.project-gallery{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,230px),1fr));gap:14px;max-width:1000px}
+.project-gallery a{border:1px solid var(--line);border-radius:8px;overflow:hidden;background:white}
+.project-gallery img{display:block;width:100%;aspect-ratio:1.55;object-fit:contain;border-bottom:1px solid var(--line)}
+.project-gallery span{display:block;padding:10px 12px;font-size:14px;letter-spacing:0}
