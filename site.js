@@ -21,17 +21,6 @@ function render(id,items){
    el.textContent=item[field];row.append(el);
   }
   if(item.url)row.insertAdjacentHTML('beforeend','<i data-icon="up"></i>');
-  if (item.outcome) {
-   const result = document.createElement('p');
-   result.textContent = item.outcome.summary + ' ';
-   const source = document.createElement('a');
-   source.href = item.outcome.source;
-   source.textContent = 'Official closing rates ↗';
-   source.target = '_blank';
-   source.rel = 'noopener';
-   result.append(source);
-   row.append(result);
-  }
   if (item.files?.length) {
    const files = document.createElement('div');
    files.className = 'project-files';
