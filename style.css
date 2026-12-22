@@ -126,3 +126,15 @@ details{margin:0}
 .awards{background:linear-gradient(#071c32fa,#071c32ed 64%,#071c3233),url(city.jpg) bottom/auto 55% no-repeat,var(--navy);padding:56px 0 200px}
 }
 @media(max-width:380px){.actions i{display:none}.btn{font-size:12px;padding:0 9px}}
+
+.gallery{padding:85px 0 60px;border-bottom:1px solid var(--line)}
+.certs{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:28px}
+.cert a{display:block;background:white;box-shadow:0 6px 24px #1025400c;border:1px solid var(--line);border-radius:9px;overflow:hidden}
+.cert img{display:block;width:100%;aspect-ratio:1.294;object-fit:contain}
+.cert span{display:block;border-top:1px solid var(--line);padding:14px 16px;font-size:15px;font-weight:700;color:var(--green)}
+.cert a:hover span,.cert a:focus-visible span{color:white;background:var(--green)}
+.cert h3{font-size:22px;line-height:1.25;margin:23px 0 7px}
+.issuer{font-size:14px;font-weight:600;color:var(--green)}
+.cert p{margin:14px 0 0;line-height:1.65;font-size:16px;color:#485b6a}
+@media(max-width:920px){.certs{grid-template-columns:1fr;gap:42px}.gallery{padding:54px 0}.cert{max-width:640px}}
+@media(max-width:650px){.meta{font-size:4.5vw;gap:1.45vw;letter-spacing:.02em}.meta em{font-size:3vw}}
