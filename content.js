@@ -13,7 +13,7 @@ const projects = [
     title: "Pakistan Stock Exchange Limited",
     label: "CFA Institute Research Challenge · 2022",
     description: "IBA Team A won Best Equity Research Report among 26 teams. Our analysis combined discounted cash flow, sum-of-the-parts and comparable company valuations. The team tested how changes in assumptions affected the result.",
-    files: [{"label":"Equity research report (PDF)","url":"https://github.com/areebalam111/areebalam111.github.io/blob/main/research/psx/research-report.pdf"},{"label":"Team presentation (PDF)","url":"https://github.com/areebalam111/areebalam111.github.io/blob/main/research/psx/team-presentation.pdf"},{"label":"Valuation model (read-only XLSX)","url":"https://github.com/areebalam111/areebalam111.github.io/blob/main/research/psx/valuation-model-read-only.xlsx"}],
+    files: [{"label":"Equity research report (PDF)","url":"research/psx/research-report.pdf"},{"label":"Team presentation (PDF)","url":"research/psx/team-presentation.pdf"},{"label":"Valuation model (read-only XLSX)","url":"research/psx/valuation-model-read-only.xlsx"}],
     previews: [{"label":"Digitalisation and investor growth","url":"research/psx/investor-growth.webp"},{"label":"Discounted cash flow and sensitivity analysis","url":"research/psx/dcf-sensitivity.webp"},{"label":"Monte Carlo valuation scenarios","url":"research/psx/monte-carlo.webp"}]
   }
 ];
