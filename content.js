@@ -18,4 +18,14 @@ const projects = [
   }
 ];
 
-const insights = [];
+const insights = [
+  {
+    "title": "When the Solution Becomes the Risk: Artificial Intelligence and the Future of Financial Risk Management",
+    "label": "AI & financial risk · 23 December 2026 · 6 min read",
+    "description": "Reflections from the GARP European Financial Risk Symposium at Deutsche Bank, London — on AI adoption, regulation, digital assets, operational resilience and the rise of autonomous agents.",
+    "url": "insights/ai-financial-risk.html",
+    "image": "https://www.garp.org/hs-fs/hubfs/GARP%20Design/event/image/efrs26-recap-banner.jpg?height=1333&name=efrs26-recap-banner.jpg&width=2000",
+    "imageAlt": "Panellists at the GARP 2026 European Financial Risk Symposium",
+    "imageCredit": "Photo: GARP event recap"
+  }
+];

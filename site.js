@@ -15,7 +15,13 @@ function render(id,items){
  for(const item of items){
   const row=document.createElement(item.url?'a':'div');
   row.className='row';
-  if(item.url){row.href=item.url;row.target='_blank';row.rel='noopener'}
+  if(item.url){row.href=item.url;if(/^https?:\/\//i.test(item.url)){row.target='_blank';row.rel='noopener'}}
+  if(item.image){
+   row.classList.add('insight-card');
+   const media=document.createElement('div');media.className='insight-media';
+   const img=document.createElement('img');img.src=item.image;img.alt=item.imageAlt||'';img.loading='lazy';
+   const credit=document.createElement('span');credit.textContent=item.imageCredit||'';media.append(img,credit);row.append(media);
+  }
   for(const field of ['label','title','description']){
    const el=document.createElement({label:'small',title:'h3',description:'p'}[field]);
    el.textContent=item[field];row.append(el);
