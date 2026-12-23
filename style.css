@@ -22,19 +22,30 @@ header a:hover,nav [aria-current],.hero a:hover,footer a:hover,summary:hover{col
 .status:before{content:"";width:9px;height:9px;background:#65efa1;border-radius:50%;animation:pulse 2s infinite}
 @keyframes pulse{0%,100%{box-shadow:0 0 0 4px #54dc8629}50%{opacity:.48;box-shadow:0 0 0 7px transparent}}
 @media(prefers-reduced-motion:reduce){.status:before{animation:none}}
-.hero{background:linear-gradient(90deg,#06192efc,#071e35d9 36%,#071c3350 76%,#091e3822),linear-gradient(#0819339c,transparent 38%,#06172c44),url(london.jpg) center 46%/cover;color:white}
-.hero .wrap{padding-block:clamp(160px,12vw,215px) 140px}
+.hero{
+ background:linear-gradient(180deg,#07192df2 0%,#0a2038bf 30%,#0a2038ad 53%,#0a20386b 76%,#07192d5c 100%),url(london.jpg) center 48% / cover;
+ background-color:#0a2038;color:white;text-align:center
+}
+.hero .wrap{padding-block:clamp(146px,14vw,212px) clamp(145px,15vw,235px)}
 h1,h2,h3,p,dd,dl{margin:0}
 h1,h2,h3,.stats strong,.meta,dt{font-family:Manrope,Arial,sans-serif}
 small,.kicker{display:block;text-transform:uppercase;font-size:12px;letter-spacing:.16em;color:var(--green);font-weight:700}
 .kicker,.awards small{color:#88dbaa;display:flex;align-items:center;gap:14px}
-.kicker:before{content:'';width:38px;height:2px;background:currentColor}
+.hero .kicker{justify-content:center;color:#9be3b7;text-wrap:balance}
+.hero h1{font-size:clamp(64px,7.6vw,112px);line-height:1.04;margin:16px 0 20px;letter-spacing:-.067em}
+.hero .meta{justify-content:center;flex-wrap:wrap;gap:9px 13px;font-size:clamp(16px,1.6vw,22px);letter-spacing:.02em}
+.hero .meta a{white-space:nowrap}
+.hero .meta em{font-size:.72em;font-style:normal}
+.hero .actions{justify-content:center;flex-wrap:wrap}
+.hero .btn{border-radius:999px;font-weight:650}
+.hero a:focus-visible{outline:2px solid white;outline-offset:5px}
+#home .stats{text-align:center;border-radius:18px}
 h1{font-size:clamp(70px,7.8vw,118px);line-height:1.12;letter-spacing:-.065em;margin:15px 0 12px;font-weight:800}
 h1 span,.meta b{color:#59bd85}
 .meta{gap:19px;letter-spacing:.06em;font-size:clamp(23px,2vw,32px);font-weight:750}
 .meta em{font:500 15px DM;letter-spacing:0;color:#e2ecef}
 .hero p,.page p{font-size:clamp(18px,1.38vw,21px);max-width:30em;line-height:1.64;margin:23px 0 32px}
-.hero p{color:#e0e8ee}
+.hero p{color:#f0f4fa;max-width:36rem;margin:22px auto 28px;text-wrap:pretty}
 .actions{gap:15px}
 .btn{display:inline-flex;border-radius:7px;gap:14px;justify-content:center;font-size:15px;font-weight:650;min-height:52px;padding:0 24px;transition:.2s}
 i{display:inline-flex}
@@ -102,14 +113,16 @@ article:nth-child(odd){border:none}
 .brand{gap:6px}
 .status{font-size:12px;padding:6px 11px}
 nav{font-size:clamp(11px,3.2vw,15px);gap:0}
-.hero{background:linear-gradient(#071c32 22%,#061b31ed 32%,#071d33db 57%,#071d3322 90%),url(london.jpg) 65% bottom/auto 78% no-repeat,var(--navy)}
-.hero .wrap{padding:155px 0 max(190px,45vw)}
-.kicker{font-size:2.45vw;letter-spacing:.1em;gap:8px}
-.kicker:before{width:19px}
+.hero{background-position:center,58% center}
+.hero .wrap{padding:152px 0 126px}
+.hero h1{font-size:clamp(50px,13.2vw,75px);margin:14px 0 18px}
+.hero .meta{gap:5px 8px;font-size:clamp(14px,4vw,19px)}
+.hero .actions .btn{flex:0 1 auto;padding-inline:17px}
+.hero .kicker{font-size:clamp(10px,2.6vw,13px);letter-spacing:.12em}
 h1{font-size:14.6vw}
 .meta{font-size:5vw;gap:2.6vw}
 .meta em{font-size:3.2vw}
-.hero p{font-size:16px;line-height:1.55;margin:20px 0 25px}
+.hero p{font-size:16px;line-height:1.6;margin:19px auto 25px;max-width:30rem}
 .actions{gap:9px}
 .btn{padding:0 12px;min-height:46px;font-size:13px;gap:7px}
 .actions .btn{flex:auto;white-space:nowrap}
@@ -163,3 +176,5 @@ details{margin:0}
 .insight-media span{font-size:11px;letter-spacing:0;color:#536678;font-weight:400;display:block;margin-top:5px}
 .insight-card i{right:16px}
 @media(max-width:690px){.insight-card{grid-template-columns:minmax(0,1fr);grid-template-rows:auto;padding:15px 34px 20px 15px}.insight-card>.insight-media{grid-column:1;grid-row:auto;margin:0 0 18px}.insight-card>small,.insight-card>h3,.insight-card>p{grid-column:1}.insight-card i{top:auto;bottom:22px;right:12px}}
+
+.hero .hero-search{max-width:40rem;font-size:clamp(16px,1.3vw,18px);line-height:1.6;margin-top:-12px;color:#f0f4fa}
